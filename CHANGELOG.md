@@ -1,6 +1,6 @@
 # Changelog
 
-### Unreleased
+### 0.8.0 (2026-12-24)
 
 - breaking-change: PHP 8.4 or newer is required
 
