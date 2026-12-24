@@ -1,5 +1,9 @@
 # Changelog
 
+### Unreleased
+
+- breaking-change: PHP 8.4 or newer is required
+
 ### 0.7.1 (2023-07-24)
 
 - "BrightskyHttpProvider" -> performance improvement
